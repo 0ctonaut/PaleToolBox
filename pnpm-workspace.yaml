@@ -1,0 +1,4 @@
+allowBuilds:
+  babylonjs: true
+  electron: true
+  esbuild: true

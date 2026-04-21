@@ -1,0 +1,10 @@
+name: paletoolbox-python
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pip
+  - pip:
+    - numpy
